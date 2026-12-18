@@ -92,16 +92,6 @@ Best-tested queries for the demo:
 
 Indexed filing coverage: Apple 2024 plus Microsoft, Amazon, Alphabet, and Meta 2023 10-K filings.
 
-## Team
-
-| Member | Branch | Owns |
-|---|---|---|
-| 1 | `feature/rag` | RAG agent, retrieval/, fraud detection model |
-| 2 | `feature/sql-chart` | SQL + chart agents, data/, FinBERT fine-tune |
-| 3 | `feature/orchestrator` → main | orchestrator/, forecaster, state.py, config.py |
-| 4 | `feature/ui-eval` | Chainlit UI, sentiment agent, RAGAS eval |
-
-The orchestrator is the only branch that merges to `main`. See `FINSIGHT_AI_BRAIN.md` for the full integration contract.
 
 ## Known limitations
 
@@ -111,4 +101,4 @@ The orchestrator is the only branch that merges to `main`. See `FINSIGHT_AI_BRAI
 
 ## License
 
-Course project — not for production use.
+Copyright (c) 2026 Mohammed Aswath M
